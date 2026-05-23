@@ -6,7 +6,7 @@ AntiAirHUD: 自动弹道解算 (稳定）
 
 AtoAHUD: 空对空版本的 AntiAirHUD ，拥有特殊功能  (不够稳定）
 
-MortarHUD: 抛射武器用的自动弹道解算，和AntiAirHUD来自同一个基础脚本的迭代  (不够稳定）
+MortarHUD: 抛射武器用的自动弹道解算，和AntiAirHUD来自同一个基础脚本的迭代  (稳定）
 
 DvADS:在一定范围内提前引爆来自敌方的火箭弹类型投射物的主动防御脚本
 
