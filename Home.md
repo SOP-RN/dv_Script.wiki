@@ -57,3 +57,11 @@ dvRWR：RWR，简化版 dvRadar，显示导弹方向并通过闪烁速度显示�
 dvRadar1：雷达，敌我不同图标不同颜色，具有 2 种尺寸调整模式，(稳定)
 
 dvRadar2：雷达，敌我相同图标不同颜色，具有 1 种尺寸调整模式，(稳定)
+
+ReSpecialProjectile: 制导导弹脚本，被flare之后可以再锁定
+
+ReSpecialProjectile Direct: 所有投射物都可使用，效果同上，但是不带平滑
+
+ReProjectileBox: 导弹碰撞箱脚本，碰撞箱被击毁即引爆导弹
+
+ReModelsController: 控制弹药消失（炸弹，火箭弹等）
