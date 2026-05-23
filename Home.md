@@ -26,13 +26,15 @@ dvHMDC/M: HMD 头戴式显示器脚本, 2个脚本对应两个物体，可同时
 
 dvInputDamp: 缓冲输入并输出一个缓冲过的输入  (稳定)
 
-dvPSE (ADV)：飞机部件损坏系统（略显繁琐）
+dvPSE (ADV)：飞机部件损坏系统（略显繁琐），包含highGturn功能，严重依赖动画机控制
 
 dvPSE ADV2：？？？（略显繁琐）
 
 High G turn：dvPSE 的原始版本，可以增强飞机的转向能力
 
-High G turn 2：一个损坏的脚本，原本作为 dvPSE 的基础
+High G turn 2：一个貌似已损坏的脚本，原本作为 dvPSE 的基础
+
+High G turn pg: 目前在用的版本，企鹅制作
 
 dv_CCam：电影运镜摄像机（已经在创意工坊中） (老版本下稳定，新版本下疑似失效)
 
