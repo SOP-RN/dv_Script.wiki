@@ -4,7 +4,8 @@
 
 AntiAirHUD: 自动弹道解算 (稳定）
 
-AtoAHUD: 空对空版本的 AntiAirHUD ，拥有特殊功能  (不够稳定）
+AtoAHUD old: 空对空版本的 AntiAirHUD ，拥有特殊功能  (偏稳定）
+AtoAHUD: 空对空版本的 AntiAirHUD ，拥有特殊功能  (稳定）
 
 MortarHUD: 抛射武器用的自动弹道解算，和AntiAirHUD来自同一个基础脚本的迭代  (稳定）
 
