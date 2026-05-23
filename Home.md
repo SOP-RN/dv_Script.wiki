@@ -30,7 +30,7 @@ dvInputDamp: 缓冲输入并输出一个缓冲过的输入  (稳定)
 
 dvPSE (ADV)：飞机部件损坏系统（略显繁琐），包含highGturn功能，严重依赖动画机控制
 
-dvPSE ADV2：？？？（略显繁琐）
+dvPSE ADV2：飞机部件损坏系统（略显繁琐），包含highGturn功能，严重依赖动画机控制，目前在AFX635上使用
 
 High G turn：dvPSE 的原始版本，可以增强飞机的转向能力
 
