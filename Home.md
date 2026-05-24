@@ -12,7 +12,7 @@ MortarHUD: 抛射武器用的自动弹道解算，和AntiAirHUD来自同一个�
 
 DvADS:在一定范围内提前引爆来自敌方的火箭弹类型投射物的主动防御脚本
 
-DvBrakeGate:刹车时启动粒子的脚本，取决于减速速率
+DvBrakeGate:基于纵向速度变化率触发粒子效果的刹车触发器 
 
 DvDampVelZ: 缓冲 Velocity Z 并输出一个缓冲过的Vel Z
 
@@ -20,9 +20,13 @@ DvSpaceFire: 按下空格射击某副武器
 
 DvSpaceFireMounted:未测试
 
-GPTSpecialProjectile: 高级导弹脚本 (继承速度不够稳定）
+dvProjVarVel: dv标准导弹脚本，特点是可变速度 (稳定）
 
-GuidedBombVel: 企鹅 的 specialprojectile 脚本的简化版，可以使滑翔炸弹继承速度 (不够稳定，同上）
+dvProjVarVel ADV: dv高级导弹脚本，特点是可变速度 (稳定）
+
+GPTSpecialProjectile:dvProjVarVel的前身
+
+GuidedBombVel: 企鹅 的 specialprojectile 脚本的简化版，可以使滑翔炸弹继承速度 (稳定）
 
 dvHMDC/M: HMD 头戴式显示器脚本, 2个脚本对应两个物体，可同时使用， 按照角度控制物体可见性 （可能需要更新功能，但是以前运行很稳定）
 
